@@ -3,25 +3,30 @@ import java.math.BigDecimal;
 public class Main {
     public static void main(String[] args) {
 
-        Car car = new Car();
-        car.setModel("BMW");
-        car.setRang("Qora");
-        car.setAvtomat(true);
-        car.setNarx(new BigDecimal("5000000000"));
+        ConstructorLesson constructorLesson = new ConstructorLesson();
+        ConstructorLesson constructorLesson2 = new ConstructorLesson(1, "Salom dunyo!");
+        ConstructorLesson constructorLesson3 = new ConstructorLesson(2, "Salom Mohirdev");
 
-        System.out.println(car.getModel());
+        constructorLesson2.print();
+        constructorLesson3.print();
 
-        TogriBurchakliUchburchak uchburchak = new TogriBurchakliUchburchak();
-        uchburchak.setGipotenuza(25);
 
-        System.out.println(uchburchak.getGipotenuza());
+        Car car = new Car("Qora", "BMW", new BigDecimal("50000000"), true);
+        car.infoCar();
 
-        Person person = new Person();
-        person.setFirstname("Karl");
-        person.setLastname("Karlov");
+        TogriBurchakliUchburchak t1 = new TogriBurchakliUchburchak(3, 4, 5);
 
-        System.out.println(person.getFirstname() + " " + person.getLastname());
+        TogriBurchakliUchburchak t2 = new TogriBurchakliUchburchak(3L, 4L, 5L);
 
+        TogriBurchakliUchburchak t3 = new TogriBurchakliUchburchak(3.5, 4.2, 5.1);
+
+        System.out.println(t1.yuza());
+        System.out.println(t2.perimetr());
+        System.out.println(t2.yuza());
+        System.out.println(t3.yuza());
+
+        Point point = new Point(3, 4, 5);
+        point.print();
 
     }
 }

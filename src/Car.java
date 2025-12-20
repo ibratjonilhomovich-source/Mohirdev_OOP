@@ -1,40 +1,26 @@
 import java.math.BigDecimal;
 
 public class Car {
+
     private String rang;
     private String model;
     private BigDecimal narx;
     private Boolean avtomat;
 
-    public String getRang() {
-        return rang;
-    }
-
-    public void setRang(String rang) {
+    public Car(String rang, String model, BigDecimal narx, Boolean avtomat) {
         this.rang = rang;
-    }
-
-    public String getModel() {
-        return model;
-    }
-
-    public void setModel(String model) {
         this.model = model;
-    }
-
-    public BigDecimal getNarx() {
-        return narx;
-    }
-
-    public void setNarx(BigDecimal narx) {
         this.narx = narx;
-    }
-
-    public Boolean getAvtomat() {
-        return avtomat;
-    }
-
-    public void setAvtomat(Boolean avtomat) {
         this.avtomat = avtomat;
+    }
+
+    public Car() {
+    }
+
+    public void infoCar(){
+        System.out.println("Rangi - " + rang);
+        System.out.println("Model - " + model);
+        System.out.println("Narx - " + narx);
+        System.out.println("Avtomat - " + avtomat);
     }
 }

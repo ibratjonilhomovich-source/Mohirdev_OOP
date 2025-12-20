@@ -1,29 +1,33 @@
 public class TogriBurchakliUchburchak {
-    private float gipotenuza;
-    private float aKatet;
-    private float bKatet;
 
-    public float getGipotenuza() {
-        return gipotenuza;
+    private double a;
+    private double b;
+    private double c;
+
+    public TogriBurchakliUchburchak(int a, int b, int c) {
+        this.a = a;
+        this.b = b;
+        this.c = c;
     }
 
-    public void setGipotenuza(float gipotenuza) {
-        this.gipotenuza = gipotenuza;
+    public TogriBurchakliUchburchak(long a, long b, long c) {
+        this.a = a;
+        this.b = b;
+        this.c = c;
     }
 
-    public float getaKatet() {
-        return aKatet;
+    public TogriBurchakliUchburchak(double a, double b, double c) {
+        this.a = a;
+        this.b = b;
+        this.c = c;
     }
 
-    public void setaKatet(float aKatet) {
-        this.aKatet = aKatet;
+    public double yuza() {
+        double p = (a + b + c) / 2;
+        return Math.sqrt(p * (p - a) * (p - b) * (p - c));
     }
 
-    public float getbKatet() {
-        return bKatet;
-    }
-
-    public void setbKatet(float bKatet) {
-        this.bKatet = bKatet;
+    public double perimetr() {
+        return a + b + c;
     }
 }
