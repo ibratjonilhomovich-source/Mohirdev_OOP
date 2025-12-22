@@ -8,5 +8,6 @@ public class PrintableImpl implements Printable {
         Printable p = new PrintableImpl();
         p.print();
         p.msg();
+
     }
 }

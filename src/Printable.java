@@ -14,4 +14,5 @@ public interface Printable {
     private void test(){
         System.out.println("test");
     }
+
 }
