@@ -72,5 +72,34 @@ public class Main {
 
         System.out.println(MathFunctions2.pow(7));
         System.out.println(MathFunctions2.pow(2.5));
+
+        System.out.println("////////////////////////////////////////////////////////////////////////////////////////////////////////////");
+
+        GeometricFigure geometricFigure = new Triangle(3, 4, 5);
+        GeometricFigure geometricFigure2 = new Rectangle(4, 6);
+        GeometricFigure geometricFigure3 = new Trapezium(6, 10, 4);
+
+        System.out.println(geometricFigure.area());
+        System.out.println(geometricFigure.perimeter());
+        System.out.println(geometricFigure2.area());
+        System.out.println(geometricFigure2.perimeter());
+        System.out.println(geometricFigure3.area());
+        System.out.println(geometricFigure3.perimeter());
+
+        System.out.println("////////////////////////////////////////////////////////////////////////////////////////////////////////////");
+
+        Animal dog = new Dog("Olapar");
+        Animal cat = new Cat("Momiqvoy");
+        Animal duck = new Duck("MagDuck");
+
+        System.out.println(dog.getName());
+        dog.sound();
+
+        System.out.println(cat.getName());
+        cat.sound();
+
+        System.out.println(duck.getName());
+        duck.sound();
+
     }
 }
