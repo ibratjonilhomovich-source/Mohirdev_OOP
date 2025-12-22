@@ -58,5 +58,19 @@ public class Main {
 
         System.out.println(laptop.getBrand());
         System.out.println(sub.getBassLevel());
+
+        System.out.println("////////////////////////////////////////////////////////////////////////////////////////////////////////////");
+
+        System.out.println(MathFunctions2.add(5, 3));
+        System.out.println(MathFunctions2.add(2.5, 4.3));
+
+        System.out.println(MathFunctions2.sub(10, 4));
+        System.out.println(MathFunctions2.multiply(3, 6));
+
+        System.out.println(MathFunctions2.div(20, 5));
+        System.out.println(MathFunctions2.abs(-12));
+
+        System.out.println(MathFunctions2.pow(7));
+        System.out.println(MathFunctions2.pow(2.5));
     }
 }
